@@ -9,14 +9,16 @@ Doma 3のリリースに向けてドキュメントを英語化する
 
 ## 方針
 
-- 前に進むことを優先する
+- とにかく前に進むことを優先する
   - 完璧な英語は目指さない
     - なんとなく伝わればいい
     - 後からブラッシュアップすればいい
-    - 元のドキュメントには冗長な記載もあるので必要なところだけを英語にする
+  - 元のドキュメントには冗長な記載もあるので必要なところだけを英語にする
   - 用語の一貫性はあんまり気にしない
-    - 後で統一する
+    - 後で徐々に統一すればいい
 - [Google Developer Documentation Style Guide](https://developers.google.com/style/)を参考にする
+- [Room Persistence Library](https://developer.android.com/training/data-storage/room/index.html)も参考にする
+  - Googleが作ったDBアクセスのライブラリなので参考にできる表現がそれなりにあるのでは？
 
 ## 対象ドキュメント
 
@@ -26,12 +28,13 @@ https://github.com/domaframework/doma/tree/doma-3/docs/sources
 ## 進め方
 
 - 担当分担表に名前を記載してから開始
+  - 複数ドキュメントにまたがる修正もあるので、その辺りは臨機応変に。多少のコンフリクトは許容していきます
 - `doma-3`ブランチにPRを送る
 - [gitter](https://gitter.im/domaframework/doma) で意見交換する
 
 ## 担当分担表
 
-|ファイル名|担当者|ステータス|コメント（何でもOK）|
+|ファイル名|主担当者|ステータス|コメント（何でもOK）|
 |---|---|---|---|
 |query/batch-delete.rst|  |   |   |
 |query/batch-insert.rst   |   |   |   |
@@ -68,3 +71,44 @@ https://github.com/domaframework/doma/tree/doma-3/docs/sources
 |release-notes.rst|   |   |   |
 |sql.rst|   |   |   |
 |transaction.rst|   |   |   |
+
+## Tips & FAQ
+### ドキュメントはどんな形式？
+reStructuredTextという形式で記述しています。  
+http://www.sphinx-doc.org/ja/stable/rest.html
+
+### ドキュメントをビルドするには何が必要？
+pythonとpipです。
+必要なライブラリは次のようにしてインストールできます。
+```sh
+$ pip install -r requirements.txt
+```
+稼動確認がとれているのはpython 2.7.6です。
+macOSで確認していますが、Windowsでも大丈夫なはず？
+
+### ドキュメントをビルドするには？
+docsディレクトリで`make dirhtml`を実行します。エラーがなく終了すればOK。
+```sh
+$ cd docs
+$ make dirhtml
+```
+
+### ビルドしたドキュメントをローカルで確認するには？
+docsディレクトリで`python server.py`を実行します。
+```sh
+$ cd docs
+$ python server.py
+```
+ブラウザで`http://localhost:5500/_build/dirhtml/`にアクセスするとビルドされたドキュメントを確認できます。
+
+LiveReloadにより、ドキュメントへの修正は即座にブラウザ上に反映されます。
+
+### ビルドの環境が用意できない...
+ビルドが通るかどうかの確認は省略してPRを送ってもらって大丈夫です。
+ビルドの確認は別の人（nakamura-to）がやります。
+
+### ビルドされたドキュメントを他の人にも見てもらいたい
+`doma-3` ブランチにマージされると下記のサイトに反映されます。  
+http://doma.readthedocs.io/ja/doma-3/
+
+英語ドキュメントにも関わらずURLに`ja`が含まれてしまっていますが、今は気にしないでください。
