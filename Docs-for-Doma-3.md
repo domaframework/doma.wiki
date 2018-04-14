@@ -23,7 +23,7 @@ Doma 3のリリースに向けてドキュメントを英語化する
 ## 対象ドキュメント
 
 `doma-3`ブランチの下記のディレクトリ以下のファイル  
-https://github.com/domaframework/doma/tree/doma-3/docs/sources
+https://github.com/domaframework/doma/tree/doma-3/docs/
 
 ## 進め方
 
@@ -83,25 +83,18 @@ pythonとpipです。
 ```sh
 $ pip install -r requirements.txt
 ```
-稼動確認がとれているのはpython 2.7.6です。
+稼動確認がとれているのはpython 2.7. 14です。
 macOSで確認していますが、Windowsでも大丈夫なはず？
 
-### ドキュメントをビルドするには？
-docsディレクトリで`make dirhtml`を実行します。エラーがなく終了すればOK。
+### ドキュメントをビルドしてローカルで確認するには？
+docsディレクトリで`sphinx-autobuild . _build/html`を実行します。
 ```sh
 $ cd docs
-$ make dirhtml
+$ sphinx-autobuild . _build/html
 ```
+ブラウザで`http://127.0.0.1:8000`にアクセスするとビルドされたドキュメントを確認できます。
 
-### ビルドしたドキュメントをローカルで確認するには？
-docsディレクトリで`python server.py`を実行します。
-```sh
-$ cd docs
-$ python server.py
-```
-ブラウザで`http://localhost:5500/_build/dirhtml/`にアクセスするとビルドされたドキュメントを確認できます。
-
-LiveReloadにより、ドキュメントへの修正は即座にブラウザ上に反映されます。
+ドキュメントへの修正は即座にブラウザ上に反映されます。
 
 ### ビルドの環境が用意できない...
 ビルドが通るかどうかの確認は省略してPRを送ってもらって大丈夫です。
