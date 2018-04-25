@@ -43,7 +43,7 @@ https://github.com/domaframework/doma/tree/doma-3/docs/
 |query/factory.rst|   |   |   |
 |query/function.rst|   |   |   |
 |query/index.rst|   |   |   |
-|query/insert.rst|   |   |   |
+|query/insert.rst| glory_of  |   |   |
 |query/procedure.rst|   |   |   |
 |query/script.rst|   |   |   |
 |query/select.rst|   |   |   |
