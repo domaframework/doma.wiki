@@ -60,7 +60,7 @@ https://github.com/domaframework/doma/tree/doma-3/docs/
 |domain.rst| nakamura-to |   |   |
 |embeddable.rst|   |   |   |
 |entity.rst| nakamura-to | 済 |   |
-|expression.rst|   |   |   |
+|expression.rst| bufferings |   |   |
 |faq.rst|   |   |   |
 |getting-started-eclipse.rst|   |   |   |
 |getting-started-idea.rst|   |   |   |
