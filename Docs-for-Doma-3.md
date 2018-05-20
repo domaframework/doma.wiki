@@ -43,7 +43,7 @@ https://github.com/domaframework/doma/tree/doma-3/docs/
 |query/factory.rst|   |   |   |
 |query/function.rst|   |   |   |
 |query/index.rst|   |   |   |
-|query/insert.rst| glory_of  |   | [PR出しました](https://github.com/domaframework/doma/pull/229)  |
+|query/insert.rst| glory_of  | 済 | [PR出しました](https://github.com/domaframework/doma/pull/229)  |
 |query/procedure.rst|   |   |   |
 |query/script.rst|   |   |   |
 |query/select.rst|   |   |   |
