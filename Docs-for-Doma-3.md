@@ -48,7 +48,7 @@ https://github.com/domaframework/doma/tree/doma-3/docs/
 |query/script.rst|   |   |   |
 |query/select.rst|   |   |   |
 |query/sql-processor.rst|   |   |   |
-|query/update.rst|   |   |   |
+|query/update.rst| glory_of |   |   |
 |query-builder/index.rst|   |   |   |
 |annotation-processing.rst|   |   |   |
 |basic.rst|   |   |   |
