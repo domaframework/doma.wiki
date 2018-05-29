@@ -55,7 +55,7 @@ https://github.com/domaframework/doma/tree/doma-3/docs/
 |build.rst|   |   |   |
 |changelog.rst|   |   |   |
 |config.rst|   |   |   |
-|dao.rst| backpaper0 |   | [forkして作業中](https://github.com/backpaper0/doma2/pull/1) |
+|dao.rst| backpaper0 | 済 |   |
 |development.rst|   |   |   |
 |domain.rst| nakamura-to |   |   |
 |embeddable.rst|   |   |   |
