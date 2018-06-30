@@ -39,7 +39,7 @@ https://github.com/domaframework/doma/tree/doma-3/docs/
 |query/batch-delete.rst|  |   |   |
 |query/batch-insert.rst   |   |   |   |
 |query/batch-update.rst   |   |   |   |
-|query/delete.rst|   |   |   |
+|query/delete.rst| glory_of |   |   |
 |query/factory.rst|   |   |   |
 |query/function.rst|   |   |   |
 |query/index.rst|   |   |   |
@@ -48,7 +48,7 @@ https://github.com/domaframework/doma/tree/doma-3/docs/
 |query/script.rst|   |   |   |
 |query/select.rst|   |   |   |
 |query/sql-processor.rst|   |   |   |
-|query/update.rst| glory_of |   |   |
+|query/update.rst| glory_of | PR中 | [PR出しました](https://github.com/domaframework/doma/pull/232)  |
 |query-builder/index.rst|   |   |   |
 |annotation-processing.rst|   |   |   |
 |basic.rst|   |   |   |
