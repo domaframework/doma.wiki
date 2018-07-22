@@ -60,7 +60,7 @@ https://github.com/domaframework/doma/tree/doma-3/docs/
 |domain.rst| nakamura-to |   |   |
 |embeddable.rst|   |   |   |
 |entity.rst| nakamura-to | 済 |   |
-|expression.rst| bufferings |   |   |
+|expression.rst| bufferings | PR  |   |
 |faq.rst|   |   |   |
 |getting-started-eclipse.rst|   |   |   |
 |getting-started-idea.rst|   |   |   |
@@ -70,7 +70,7 @@ https://github.com/domaframework/doma/tree/doma-3/docs/
 |lombok-support.rst|   |   |   |
 |release-notes.rst|   |   |   |
 |sql.rst|   |   |   |
-|transaction.rst|   |   |   |
+|transaction.rst| bufferings  |   |   |
 
 ## Tips & FAQ
 ### ドキュメントはどんな形式？
