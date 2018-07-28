@@ -39,14 +39,14 @@ https://github.com/domaframework/doma/tree/doma-3/docs/
 |query/batch-delete.rst|  |   |   |
 |query/batch-insert.rst   |   |   |   |
 |query/batch-update.rst   |   |   |   |
-|query/delete.rst| glory_of |   |   |
+|query/delete.rst| glory_of | PR | [PR出しました　](https://github.com/domaframework/doma/pull/235)  |
 |query/factory.rst|   |   |   |
 |query/function.rst|   |   |   |
 |query/index.rst|   |   |   |
 |query/insert.rst| glory_of  | 済 | [PR出しました](https://github.com/domaframework/doma/pull/229)  |
 |query/procedure.rst|   |   |   |
 |query/script.rst|   |   |   |
-|query/select.rst|   |   |   |
+|query/select.rst| glory_of |   |   |
 |query/sql-processor.rst|   |   |   |
 |query/update.rst| glory_of | 済 | [PR出しました](https://github.com/domaframework/doma/pull/232)  |
 |query-builder/index.rst|   |   |   |
