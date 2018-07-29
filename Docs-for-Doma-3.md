@@ -51,7 +51,7 @@ https://github.com/domaframework/doma/tree/doma-3/docs/
 |query/update.rst| glory_of | 済 | [PR出しました](https://github.com/domaframework/doma/pull/232)  |
 |query-builder/index.rst|   |   |   |
 |annotation-processing.rst|   |   |   |
-|basic.rst|   |   |   |
+|basic.rst| bufferings |   |   |
 |build.rst|   |   |   |
 |changelog.rst|   |   |   |
 |config.rst|   |   |   |
@@ -60,7 +60,7 @@ https://github.com/domaframework/doma/tree/doma-3/docs/
 |domain.rst| nakamura-to |   |   |
 |embeddable.rst|   |   |   |
 |entity.rst| nakamura-to | 済 |   |
-|expression.rst| bufferings | PR  |   |
+|expression.rst| bufferings | 済 |   |
 |faq.rst|   |   |   |
 |getting-started-eclipse.rst|   |   |   |
 |getting-started-idea.rst|   |   |   |
@@ -70,7 +70,7 @@ https://github.com/domaframework/doma/tree/doma-3/docs/
 |lombok-support.rst|   |   |   |
 |release-notes.rst|   |   |   |
 |sql.rst|   |   |   |
-|transaction.rst| bufferings  |   |   |
+|transaction.rst| bufferings | PR |   |
 
 ## Tips & FAQ
 ### ドキュメントはどんな形式？
