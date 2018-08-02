@@ -39,7 +39,7 @@ https://github.com/domaframework/doma/tree/doma-3/docs/
 |query/batch-delete.rst|  |   |   |
 |query/batch-insert.rst   |   |   |   |
 |query/batch-update.rst   |   |   |   |
-|query/delete.rst| glory_of | PR | [PR出しました　](https://github.com/domaframework/doma/pull/235)  |
+|query/delete.rst| glory_of | 済 | [PR出しました　](https://github.com/domaframework/doma/pull/235)  |
 |query/factory.rst|   |   |   |
 |query/function.rst|   |   |   |
 |query/index.rst|   |   |   |
