@@ -38,7 +38,7 @@ https://github.com/domaframework/doma/tree/doma-3/docs/
 |---|---|---|---|
 |query/batch-delete.rst|  |   |   |
 |query/batch-insert.rst   |   |   |   |
-|query/batch-update.rst   | glory_of |   |   |
+|query/batch-update.rst   | glory_of | PR  | [PR出しました](https://github.com/domaframework/doma/pull/249)  |
 |query/delete.rst| glory_of | 済 | [PR出しました　](https://github.com/domaframework/doma/pull/235)  |
 |query/factory.rst|   |   |   |
 |query/function.rst|   |   |   |
@@ -62,7 +62,7 @@ https://github.com/domaframework/doma/tree/doma-3/docs/
 |entity.rst| nakamura-to | 済 |   |
 |expression.rst| bufferings | 済 |   |
 |faq.rst|   |   |   |
-|getting-started-eclipse.rst|   |   |   |
+|getting-started-eclipse.rst| glory_of |   |   |
 |getting-started-idea.rst|   |   |   |
 |index.rst|nakamura-to| 済 |   |
 |integration-test.rst|   |   |   |
@@ -70,7 +70,7 @@ https://github.com/domaframework/doma/tree/doma-3/docs/
 |lombok-support.rst|   |   |   |
 |release-notes.rst|   |   |   |
 |sql.rst|   |   |   |
-|transaction.rst| bufferings | PR |   |
+|transaction.rst| bufferings | 済 |   |
 
 ## Tips & FAQ
 ### ドキュメントはどんな形式？
