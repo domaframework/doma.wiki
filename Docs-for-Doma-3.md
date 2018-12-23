@@ -62,7 +62,7 @@ https://github.com/domaframework/doma/tree/doma-3/docs/
 |entity.rst| nakamura-to | 済 |   |
 |expression.rst| bufferings | 済 |   |
 |faq.rst|   |   |   |
-|getting-started-eclipse.rst| glory_of | PR  | [PR出しました](https://github.com/domaframework/doma/pull/250)  |
+|getting-started-eclipse.rst| glory_of | 済  | [PR出しました](https://github.com/domaframework/doma/pull/250)  |
 |getting-started-idea.rst| glory_of  |   |   |
 |index.rst|nakamura-to| 済 |   |
 |integration-test.rst|   |   |   |
