@@ -1,11 +1,11 @@
 ## 目的
 
-Doma 3のリリースに向けてドキュメントを英語化する
+Doma 2のドキュメントを英語化する（Doma 2から派生するDoma 3のドキュメントも英語化する）
 
 ## 目標
 
-- Java 11がリリースされる2018/9までに完了させる
-  - ただし、英語化が完了しなくてもDoma 3は2018年中にリリース予定 
+- Doma 3がリリースされる頃には全部英語化されていることを目指す
+  - Doma 3はRaw String LiteralsがJavaに導入されたらリリースする予定です
 
 ## 方針
 
@@ -22,14 +22,14 @@ Doma 3のリリースに向けてドキュメントを英語化する
 
 ## 対象ドキュメント
 
-`doma-3`ブランチの下記のディレクトリ以下のファイル  
-https://github.com/domaframework/doma/tree/doma-3/docs/
+`master`ブランチの下記のディレクトリ以下のファイル  
+https://github.com/domaframework/doma/tree/master/docs/
 
 ## 進め方
 
 - 担当分担表に名前を記載してから開始
   - 複数ドキュメントにまたがる修正もあるので、その辺りは臨機応変に。多少のコンフリクトは許容していきます
-- `doma-3`ブランチにPRを送る
+- `master`ブランチにPRを送る
 - [gitter](https://gitter.im/domaframework/doma) で意見交換する
 
 ## 担当分担表
@@ -83,7 +83,7 @@ pythonとpipです。
 ```sh
 $ pip install -r requirements.txt
 ```
-稼動確認がとれているのはpython 2.7. 14です。
+稼動確認がとれているのはpython 3.7.1です。
 macOSで確認していますが、Windowsでも大丈夫なはず？
 
 ### ドキュメントをビルドしてローカルで確認するには？
@@ -101,7 +101,7 @@ $ sphinx-autobuild . _build/html
 ビルドの確認は別の人（nakamura-to）がやります。
 
 ### ビルドされたドキュメントを他の人にも見てもらいたい
-`doma-3` ブランチにマージされると下記のサイトに反映されます。  
-http://doma.readthedocs.io/ja/doma-3/
+`master` ブランチにマージされると下記のサイトに反映されます。  
+https://doma.readthedocs.io/ja/latest/
 
 英語ドキュメントにも関わらずURLに`ja`が含まれてしまっていますが、今は気にしないでください。
