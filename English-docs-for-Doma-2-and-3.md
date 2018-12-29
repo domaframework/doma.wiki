@@ -56,7 +56,7 @@ https://github.com/domaframework/doma/tree/master/docs/
 |changelog.rst|   |   |   |
 |config.rst|   |   |   |
 |dao.rst| backpaper0 | 済 |   |
-|development.rst| nakamura-to  |   |   |
+|development.rst| nakamura-to  | 済 |   |
 |domain.rst| nakamura-to |   |   |
 |embeddable.rst|   |   |   |
 |entity.rst| nakamura-to | 済 |   |
