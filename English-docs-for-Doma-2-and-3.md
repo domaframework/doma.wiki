@@ -68,7 +68,7 @@ https://github.com/domaframework/doma/tree/master/docs/
 |integration-test.rst|   |   |   |
 |kotlin-support.rst|   |   |   |
 |lombok-support.rst|   |   |   |
-|release-notes.rst|   |   |   |
+|release-notes.rst| nakamura-to  | 済  |   |
 |sql.rst|   |   |   |
 |transaction.rst| bufferings | 済 |   |
 
