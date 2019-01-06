@@ -79,8 +79,9 @@ http://www.sphinx-doc.org/ja/stable/rest.html
 
 ### ドキュメントをビルドするには何が必要？
 pythonとpipです。
-必要なライブラリは次のようにしてインストールできます。
+必要なライブラリはdocsディレクトリで次のようにしてインストールできます。
 ```sh
+$ cd docs
 $ pip install -r requirements.txt
 ```
 稼動確認がとれているのはpython 3.7.1です。
@@ -102,6 +103,4 @@ $ sphinx-autobuild . _build/html
 
 ### ビルドされたドキュメントを他の人にも見てもらいたい
 `master` ブランチにマージされると下記のサイトに反映されます。  
-https://doma.readthedocs.io/ja/latest/
-
-英語ドキュメントにも関わらずURLに`ja`が含まれてしまっていますが、今は気にしないでください。
+https://doma.readthedocs.io/en/latest/
