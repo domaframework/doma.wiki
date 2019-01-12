@@ -65,7 +65,7 @@ https://github.com/domaframework/doma/tree/master/docs/
 |getting-started-eclipse.rst| glory_of | 済  | [PR出しました](https://github.com/domaframework/doma/pull/250)  |
 |getting-started-idea.rst| glory_of  |   |   |
 |index.rst|nakamura-to| 済 |   |
-|integration-test.rst|   |   |   |
+|integration-test.rst| nakamura-to  |   |   |
 |kotlin-support.rst|   |   |   |
 |lombok-support.rst|   |   |   |
 |release-notes.rst| nakamura-to  | 済  |   |
