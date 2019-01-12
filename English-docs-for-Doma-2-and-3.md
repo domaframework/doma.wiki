@@ -53,7 +53,7 @@ https://github.com/domaframework/doma/tree/master/docs/
 |annotation-processing.rst| nakamura-to  |   |   |
 |basic.rst| bufferings |   |   |
 |build.rst| nakamura-to  |   |   |
-|changelog.rst|   |   |   |
+|changelog.rst| nakamura-to |   |   |
 |config.rst|   |   |   |
 |dao.rst| backpaper0 | 済 |   |
 |development.rst| nakamura-to  | 済 |   |
