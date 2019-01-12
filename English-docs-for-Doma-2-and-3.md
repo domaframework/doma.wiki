@@ -42,7 +42,7 @@ https://github.com/domaframework/doma/tree/master/docs/
 |query/delete.rst| glory_of | 済 | [PR出しました　](https://github.com/domaframework/doma/pull/235)  |
 |query/factory.rst|   |   |   |
 |query/function.rst|   |   |   |
-|query/index.rst|   |   |   |
+|query/index.rst| nakamura-to  |   |   |
 |query/insert.rst| glory_of  | 済 | [PR出しました](https://github.com/domaframework/doma/pull/229)  |
 |query/procedure.rst|   |   |   |
 |query/script.rst|   |   |   |
@@ -50,9 +50,9 @@ https://github.com/domaframework/doma/tree/master/docs/
 |query/sql-processor.rst|   |   |   |
 |query/update.rst| glory_of | 済 | [PR出しました](https://github.com/domaframework/doma/pull/232)  |
 |query-builder/index.rst|   |   |   |
-|annotation-processing.rst|   |   |   |
+|annotation-processing.rst| nakamura-to  |   |   |
 |basic.rst| bufferings |   |   |
-|build.rst|   |   |   |
+|build.rst| nakamura-to  |   |   |
 |changelog.rst|   |   |   |
 |config.rst|   |   |   |
 |dao.rst| backpaper0 | 済 |   |
@@ -61,7 +61,7 @@ https://github.com/domaframework/doma/tree/master/docs/
 |embeddable.rst|   |   |   |
 |entity.rst| nakamura-to | 済 |   |
 |expression.rst| bufferings | 済 |   |
-|faq.rst|   |   |   |
+|faq.rst| nakamura-to  |   |   |
 |getting-started-eclipse.rst| glory_of | 済  | [PR出しました](https://github.com/domaframework/doma/pull/250)  |
 |getting-started-idea.rst| glory_of  |   |   |
 |index.rst|nakamura-to| 済 |   |
