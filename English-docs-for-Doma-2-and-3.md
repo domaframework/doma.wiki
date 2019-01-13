@@ -54,7 +54,7 @@ https://github.com/domaframework/doma/tree/master/docs/
 |basic.rst| bufferings |   |   |
 |build.rst| nakamura-to  | 済  |   |
 |changelog.rst| nakamura-to | 済  | 削除しました  |
-|config.rst|   |   |   |
+|config.rst| nakamura-to |   |   |
 |dao.rst| backpaper0 | 済 |   |
 |development.rst| nakamura-to  | 済 |   |
 |domain.rst| nakamura-to | 済  |   |
