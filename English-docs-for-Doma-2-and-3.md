@@ -66,8 +66,8 @@ https://github.com/domaframework/doma/tree/master/docs/
 |getting-started-idea.rst| glory_of  |   |   |
 |index.rst|nakamura-to| 済 |   |
 |integration-test.rst| nakamura-to  |  済 |  削除しました |
-|kotlin-support.rst|   |   |   |
-|lombok-support.rst|   |   |   |
+|kotlin-support.rst| nakamura-to  |   |   |
+|lombok-support.rst| nakamura-to  |   |   |
 |release-notes.rst| nakamura-to  | 済  |   |
 |sql.rst|   |   |   |
 |transaction.rst| bufferings | 済 |   |
