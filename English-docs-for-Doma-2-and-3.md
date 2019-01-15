@@ -66,10 +66,10 @@ https://github.com/domaframework/doma/tree/master/docs/
 |getting-started-idea.rst| glory_of  |   |   |
 |index.rst|nakamura-to| 済 |   |
 |integration-test.rst| nakamura-to  |  済 |  削除しました |
-|kotlin-support.rst| nakamura-to  |   |   |
-|lombok-support.rst| nakamura-to  |   |   |
+|kotlin-support.rst| nakamura-to  | 済  |   |
+|lombok-support.rst| nakamura-to  | 済  |   |
 |release-notes.rst| nakamura-to  | 済  |   |
-|sql.rst|   |   |   |
+|sql.rst| nakamura-to  |   |   |
 |transaction.rst| bufferings | 済 |   |
 
 ## Tips & FAQ
