@@ -54,11 +54,11 @@ https://github.com/domaframework/doma/tree/master/docs/
 |basic.rst| bufferings |   |   |
 |build.rst| nakamura-to  | 済  |   |
 |changelog.rst| nakamura-to | 済  | 削除しました  |
-|config.rst| nakamura-to |   |   |
+|config.rst| nakamura-to |  済 |   |
 |dao.rst| backpaper0 | 済 |   |
 |development.rst| nakamura-to  | 済 |   |
 |domain.rst| nakamura-to | 済  |   |
-|embeddable.rst| nakamura-to  |   |   |
+|embeddable.rst| nakamura-to  | 済  |   |
 |entity.rst| nakamura-to | 済 |   |
 |expression.rst| bufferings | 済 |   |
 |faq.rst| nakamura-to  | 済  |   |
