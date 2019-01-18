@@ -63,7 +63,7 @@ https://github.com/domaframework/doma/tree/master/docs/
 |expression.rst| bufferings | 済 |   |
 |faq.rst| nakamura-to  | 済  |   |
 |getting-started-eclipse.rst| glory_of | 済  | [PR出しました](https://github.com/domaframework/doma/pull/250)  |
-|getting-started-idea.rst| glory_of  | PR | [PR出しました](https://github.com/domaframework/doma/pull/274)  |
+|getting-started-idea.rst| glory_of  | 済 | [PR出しました](https://github.com/domaframework/doma/pull/274)  |
 |index.rst|nakamura-to| 済 |   |
 |integration-test.rst| nakamura-to  |  済 |  削除しました |
 |kotlin-support.rst| nakamura-to  | 済  |   |
