@@ -51,7 +51,7 @@ https://github.com/domaframework/doma/tree/master/docs/
 |query/update.rst| glory_of | 済 | [PR出しました](https://github.com/domaframework/doma/pull/232)  |
 |query-builder/index.rst|   |   |   |
 |annotation-processing.rst| nakamura-to  | 済  |   |
-|basic.rst| bufferings |   |   |
+|basic.rst| nakamura-to |   |   |
 |build.rst| nakamura-to  | 済  |   |
 |changelog.rst| nakamura-to | 済  | 削除しました  |
 |config.rst| nakamura-to |  済 |   |
