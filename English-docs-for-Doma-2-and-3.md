@@ -49,9 +49,9 @@ https://github.com/domaframework/doma/tree/master/docs/
 |query/select.rst| glory_of | 済 | [PR出しました](https://github.com/domaframework/doma/pull/244)  |
 |query/sql-processor.rst|   |   |   |
 |query/update.rst| glory_of | 済 | [PR出しました](https://github.com/domaframework/doma/pull/232)  |
-|query-builder/index.rst| nakamura-to  |   |   |
+|query-builder/index.rst| nakamura-to  | 済  |   |
 |annotation-processing.rst| nakamura-to  | 済  |   |
-|basic.rst| nakamura-to |   |   |
+|basic.rst| nakamura-to | 済  |   |
 |build.rst| nakamura-to  | 済  |   |
 |changelog.rst| nakamura-to | 済  | 削除しました  |
 |config.rst| nakamura-to |  済 |   |
@@ -69,7 +69,7 @@ https://github.com/domaframework/doma/tree/master/docs/
 |kotlin-support.rst| nakamura-to  | 済  |   |
 |lombok-support.rst| nakamura-to  | 済  |   |
 |release-notes.rst| nakamura-to  | 済  |   |
-|sql.rst| nakamura-to  |   |   |
+|sql.rst| nakamura-to  | 済  |   |
 |transaction.rst| bufferings | 済 |   |
 
 ## Tips & FAQ
