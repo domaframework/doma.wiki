@@ -47,7 +47,7 @@ https://github.com/domaframework/doma/tree/master/docs/
 |query/procedure.rst|   |   |   |
 |query/script.rst|   |   |   |
 |query/select.rst| glory_of | 済 | [PR出しました](https://github.com/domaframework/doma/pull/244)  |
-|query/sql-processor.rst|   |   |   |
+|query/sql-processor.rst| nakamura-to  |   |   |
 |query/update.rst| glory_of | 済 | [PR出しました](https://github.com/domaframework/doma/pull/232)  |
 |query-builder/index.rst| nakamura-to  | 済  |   |
 |annotation-processing.rst| nakamura-to  | 済  |   |
