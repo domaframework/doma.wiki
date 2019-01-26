@@ -40,14 +40,14 @@ https://github.com/domaframework/doma/tree/master/docs/
 |query/batch-insert.rst   | glory_of |   |   |
 |query/batch-update.rst   | glory_of | 済  | [PR出しました](https://github.com/domaframework/doma/pull/249)  |
 |query/delete.rst| glory_of | 済 | [PR出しました　](https://github.com/domaframework/doma/pull/235)  |
-|query/factory.rst|  nakamura-to |   |   |
-|query/function.rst| nakamura-to  |   |   |
+|query/factory.rst|  nakamura-to | 済  |   |
+|query/function.rst| nakamura-to  | 済  |   |
 |query/index.rst| nakamura-to  | 済  |   |
 |query/insert.rst| glory_of  | 済 | [PR出しました](https://github.com/domaframework/doma/pull/229)  |
-|query/procedure.rst| nakamura-to  |   |   |
-|query/script.rst| nakamura-to  |   |   |
+|query/procedure.rst| nakamura-to  | 済  |   |
+|query/script.rst| nakamura-to  | 済  |   |
 |query/select.rst| glory_of | 済 | [PR出しました](https://github.com/domaframework/doma/pull/244)  |
-|query/sql-processor.rst| nakamura-to  |   |   |
+|query/sql-processor.rst| nakamura-to  | 済  |   |
 |query/update.rst| glory_of | 済 | [PR出しました](https://github.com/domaframework/doma/pull/232)  |
 |query-builder/index.rst| nakamura-to  | 済  |   |
 |annotation-processing.rst| nakamura-to  | 済  |   |
