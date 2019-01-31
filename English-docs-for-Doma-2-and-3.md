@@ -36,7 +36,7 @@ https://github.com/domaframework/doma/tree/master/docs/
 
 |ファイル名|主担当者|ステータス|コメント（何でもOK）|
 |---|---|---|---|
-|query/batch-delete.rst|  | glory_of  |   |
+|query/batch-delete.rst| glory_of |  |   |
 |query/batch-insert.rst   | glory_of | PR  | [PR出しました](https://github.com/domaframework/doma/pull/292)  |
 |query/batch-update.rst   | glory_of | 済  | [PR出しました](https://github.com/domaframework/doma/pull/249)  |
 |query/delete.rst| glory_of | 済 | [PR出しました　](https://github.com/domaframework/doma/pull/235)  |
