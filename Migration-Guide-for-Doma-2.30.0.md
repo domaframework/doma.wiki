@@ -23,11 +23,13 @@ dependencies {
 }
 ```
 
+For Kotlin projects, use kapt in place of annotationProcessor.
+
 ## IDEA
 Change your Gradle build script and import it.
 
 ## Eclipse
 Change your Gradle build script and generate eclipse setting files.
 
-See https://doma.readthedocs.io/en/2.30.0/build/#build-with-eclipse
-See https://github.com/domaframework/simple-examples
+- See https://doma.readthedocs.io/en/2.30.0/build/#build-with-eclipse
+- See https://github.com/domaframework/simple-examples
