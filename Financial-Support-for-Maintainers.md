@@ -30,4 +30,4 @@ To receive support, maintainers must:
 Please inform @nakamura-to of your willingness to engage in ongoing maintenance.
 
 ### When does this support start?
-It applies starting from September 2024.
+It starts from September 2024.
