@@ -1,3 +1,13 @@
+## Upgrading to Version 3.3
+
+### StandardJdbcMappingVisitor#visitObjectWrapper
+
+Due to the changes introduced in [#1252](https://github.com/domaframework/doma/pull/1252), modifications have been made to the `visitObjectWrapper` method in `org.seasar.doma.jdbc.dialect.StandardDialect.StandardJdbcMappingVisitor`. If your custom class overrides this method, please update it accordingly to reflect the changes.
+
+### SqlLogFormattingVisitor
+
+As part of the changes introduced in [#1252](https://github.com/domaframework/doma/pull/1252), all existing methods in `org.seasar.doma.jdbc.SqlLogFormattingVisitor` have been marked as deprecated. Instead, use the methods with the same name that have `org.seasar.doma.jdbc.JdbcMappingHint` as the type of the third parameter.
+
 ## Upgrading to Version 3.0
 
 ### Java Version
