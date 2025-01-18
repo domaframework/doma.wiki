@@ -3,6 +3,7 @@
 ### StandardJdbcMappingVisitor#visitObjectWrapper
 
 Due to the changes introduced in [#1252](https://github.com/domaframework/doma/pull/1252), modifications have been made to the `visitObjectWrapper` method in `org.seasar.doma.jdbc.dialect.StandardDialect.StandardJdbcMappingVisitor`. If your custom class overrides this method, please update it accordingly to reflect the changes.
+If no changes are made to your implementation, the functionality introduced in [#1252](https://github.com/domaframework/doma/pull/1252) will simply be unavailable. There are no other disadvantages.
 
 ### SqlLogFormattingVisitor
 
