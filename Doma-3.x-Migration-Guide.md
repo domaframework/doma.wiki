@@ -7,7 +7,7 @@ If no changes are made to your implementation, the functionality introduced in [
 
 ### SqlLogFormattingVisitor
 
-As part of the changes introduced in [#1252](https://github.com/domaframework/doma/pull/1252), all existing methods in `org.seasar.doma.jdbc.SqlLogFormattingVisitor` have been marked as deprecated. Instead, use the methods with the same name that have `org.seasar.doma.jdbc.JdbcMappingHint` as the type of the third parameter.
+As part of the changes introduced in [#1252](https://github.com/domaframework/doma/pull/1252) and [#1262](https://github.com/domaframework/doma/pull/1262), all existing methods in `org.seasar.doma.jdbc.SqlLogFormattingVisitor` have been marked as deprecated. Instead, use the methods with the same name that have `org.seasar.doma.jdbc.JdbcMappingHint` as the type of the third parameter.
 
 ## Upgrading to Version 3.0
 
